@@ -5,7 +5,7 @@
 -->
 -------
   
-- 🔭 I’m currently working on `Angular 19`
+- 🔭 I’m currently working on `Angular 22`
 - 🌱 I’m currently learning `NestJS`
 - 🌇 Living on Mexico City 
 
